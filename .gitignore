@@ -1,4 +1,2 @@
-mysql/data/
-redis/data/
-*.sock
-.env
+mysql/data/*
+redis/data/*
