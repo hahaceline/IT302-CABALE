@@ -26,26 +26,3 @@ Clone the repository:
 ```bash
 git clone https://github.com/hahaceline/IT302-CABALE.git
 
-docker-compose ps -a
-docker-compose logs
-docker-compose exec workspace bash
-docker-compose exec php bash
-docker-compose exec php php -v
-docker-compose restart php
-docker-compose build php
-docker-compose down
-
-
-Access Points
-Service	URL / Port
-Website	http://localhost
-phpMyAdmin	http://localhost:8080
-Mailhog UI	http://localhost:8025
-MySQL	localhost:3306
-Redis	localhost:6379
-
-
-Notes
-mysql/data and redis/data are ignored by Git (persistent runtime data, not source code).
-PHP configuration lives in php/conf.d/php.ini.
-Nginx configuration lives in nginx/conf.d/default.conf.
