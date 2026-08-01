@@ -1,31 +1,27 @@
-# IT302-CABALE - Docker Compose Self-Container Setup
+# IT302 - Docker Compose Self-Container Template
 
-A self-contained Docker Compose environment for PHP and MySQL web application development.
+A self-contained Docker Compose environment with:
 
-## Included Services
+- Nginx – Web server (ports 80, 443)
+- PHP 8.2 (Devilbox base, custom Dockerfile) – Application server
+- MySQL 8.0 – Database (port 3306)
+- phpMyAdmin – Database management UI (port 8080)
+- Workspace – Development container with PHP, Composer, Git, Node, npm
+- Redis – Cache (port 6379)
+- Mailhog – Email testing (SMTP 1025, Web UI 8025)
 
-This project contains the following services:
+---
 
-- **Nginx** – Web server (Ports 80, 443)
-- **PHP 8.2** – Application server using custom Dockerfile
-- **MySQL 8.0** – Database server (Port 3306)
-- **phpMyAdmin** – Database management interface (Port 8080)
-- **Workspace** – Development container with PHP, Composer, Git, Node.js, and npm
-- **Redis** – Cache service (Port 6379)
-- **MailHog** – Email testing service (SMTP Port 1025, Web UI Port 8025)
-
-
-# Requirements
-
-Before running this project, make sure you have:
+## Requirements
 
 - Docker Desktop installed and running
-- Git installed
+- Git
 
+---
 
-# How to Run
+## How to Run
 
-Clone this repository:
+Clone the repository:
 
 ```bash
-git clone https://github.com/hahaceline/IT302-CABALE.git
+git clone <your-repository-link>
